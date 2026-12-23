@@ -2454,3 +2454,31 @@ body[data-mode="light"] .pill{color:var(--text);background:#fff}
     min-height: 160px !important;
   }
 }
+/* مخصوص موبایل */
+@media (max-width: 768px) {
+  /* پیدا کردن کانتینر دکمه‌های هدر */
+  header, .top-bar, .header-actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 10px !important;
+  }
+
+  /* کوچک‌تر کردن دکمه‌های متنی و آیکونی */
+  .top-bar button, .header-actions button {
+    padding: 6px 10px !important;
+    font-size: 12px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    border-radius: 12px !important;
+  }
+
+  /* دکمه‌های «امروز» و «پروفایل من» رو کمی بزرگ‌تر و جداتر کن */
+  .top-bar button:nth-last-child(1),
+  .top-bar button:nth-last-child(2) {
+    font-size: 11px !important;
+    padding: 6px 8px !important;
+  }
+}
