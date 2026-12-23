@@ -2564,3 +2564,78 @@ body[data-mode="light"] .pill{color:var(--text);background:#fff}
     z-index: 40 !important;
   }
 }
+/* ============================================================
+   📱 THEME MODAL MOBILE FIX — پنل تم در موبایل
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* مودال تم در موبایل کمی جمع‌وجورتر و تمام‌عرض */
+  .dialog {
+    width: 94% !important;
+    padding: 16px !important;
+  }
+
+  /* گرید تم‌ها: ۲ ستونه، با فاصله‌ی مناسب */
+  .theme-grid-2 {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  /* دکمه‌های تم: تمام‌عرض، هم‌اندازه، بدون شکستن متن */
+  .theme-card-btn {
+    width: 100% !important;
+    padding: 11px 8px !important;
+    font-size: 12px !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    justify-content: center !important;
+  }
+
+  /* اسم تم (متن انگلیسی) */
+  .theme-card-btn > span:first-child {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    max-width: 70% !important;
+  }
+
+  /* دایره‌ی رنگی کنار اسم تم */
+  .theme-dot {
+    width: 14px !important;
+    height: 14px !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* دکمه‌های تاریک/روشن: ۲ ستونه، هم‌اندازه */
+  .mode-grid-2 {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    width: 100% !important;
+  }
+
+  .mode-card-btn {
+    width: 100% !important;
+    padding: 11px 8px !important;
+    font-size: 12px !important;
+    gap: 6px !important;
+    white-space: nowrap !important;
+    justify-content: center !important;
+  }
+
+  /* عنوان بخش‌های تم */
+  .theme-section-title {
+    font-size: 14px !important;
+    margin: 14px 0 8px !important;
+  }
+
+  /* متن راهنما */
+  .theme-hint {
+    font-size: 11px !important;
+    margin-top: 10px !important;
+  }
+}
