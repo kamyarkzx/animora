@@ -2031,3 +2031,195 @@ body[data-mode="light"] .pill{color:var(--text);background:#fff}
   top: 10px;
   right: 10px;
 }
+/* ============================================================
+   📱 MOBILE RESPONSIVE FIX — اصلاح کامل موبایل
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* ۱. جلوگیری از بیرون زدن افقی صفحه */
+  html, body {
+    overflow-x: hidden !important;
+    width: 100% !important;
+  }
+
+  /* ۲. هدر و نوار بالا */
+  header {
+    height: auto !important;
+    padding: 10px 0 !important;
+  }
+  .nav {
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+  }
+  .logo {
+    font-size: 20px !important;
+  }
+  .header-actions {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    gap: 5px !important;
+  }
+  .search-wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    order: 10;
+    margin-top: 6px;
+  }
+  .pill, .sound-btn, .burger {
+    padding: 7px 10px !important;
+    font-size: 12px !important;
+    height: 36px !important;
+  }
+
+  /* ۳. اسلایدر و بنر جوجوتسو */
+  .hero-slider {
+    height: 260px !important;
+    border-radius: 16px !important;
+    margin: 12px 0 !important;
+  }
+  .hero-slide {
+    padding: 18px !important;
+    background-position: center !important;
+  }
+  .hero-slide-content {
+    max-width: 100% !important;
+    width: 100% !important;
+    text-align: right !important;
+  }
+  .hero-slide-content h2 {
+    font-size: 22px !important;
+    margin-bottom: 6px !important;
+  }
+  .hero-slide-content p {
+    font-size: 12px !important;
+    margin-bottom: 10px !important;
+    display: block !important;
+    max-width: 90% !important;
+  }
+  .hero-actions {
+    gap: 6px !important;
+  }
+  .hero-actions button {
+    padding: 8px 12px !important;
+    font-size: 12px !important;
+    white-space: nowrap !important;
+  }
+  .slider-arrow {
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 18px !important;
+  }
+
+  /* ۴. گرید آمار */
+  .mini-stats-grid, .stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+  .mini-stat {
+    padding: 12px 8px !important;
+  }
+  .mini-stat-num {
+    font-size: 20px !important;
+  }
+
+  /* ۵. ردیف‌های افقی انیمه */
+  .anime-row-section {
+    padding: 12px 0 !important;
+  }
+  .row-head h2 {
+    font-size: 16px !important;
+  }
+  .row-head .pill {
+    font-size: 11px !important;
+    padding: 6px 10px !important;
+  }
+  .anime-card-h {
+    flex: 0 0 130px !important;
+  }
+  .anime-card-h .poster {
+    height: 180px !important;
+    font-size: 36px !important;
+  }
+  .anime-card-h .info h3 {
+    font-size: 12px !important;
+  }
+
+  /* ۶. کارت‌های اصلی تب انیمه */
+  .cards {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+  }
+  #discover .anime .poster {
+    height: 200px !important;
+    min-height: 200px !important;
+  }
+  .anime .info h3 {
+    font-size: 13px !important;
+  }
+  .anime .info button {
+    font-size: 11px !important;
+    padding: 6px !important;
+  }
+
+  /* ۷. نوار پایین موبایل */
+  .bottom-nav {
+    display: flex !important;
+    padding: 6px 0 !important;
+  }
+  body {
+    padding-bottom: 72px !important;
+  }
+
+  /* ۸. مودال‌ها و پروفایل */
+  .dialog {
+    width: 95% !important;
+    padding: 16px !important;
+    max-height: 88vh !important;
+  }
+  .profile-stats-row {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .avatar-emoji-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  /* ۹. بخش‌های فکت، چالش، تقویم */
+  .tool {
+    padding: 14px !important;
+  }
+  .fact-text {
+    font-size: 13px !important;
+  }
+  .calendar-day {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px !important;
+  }
+  .calendar-day-name {
+    width: 100% !important;
+    text-align: right !important;
+  }
+
+  /* ۱۰. اصلاح چیدمان RTL که کج شده بود */
+  .wrap {
+    padding: 0 14px !important;
+  }
+}
+
+/* برای گوشی‌های خیلی کوچیک‌تر */
+@media (max-width: 400px) {
+  .hero-slide-content h2 {
+    font-size: 18px !important;
+  }
+  .anime-card-h {
+    flex: 0 0 115px !important;
+  }
+  .anime-card-h .poster {
+    height: 160px !important;
+  }
+  #discover .anime .poster {
+    height: 170px !important;
+    min-height: 170px !important;
+  }
+}
