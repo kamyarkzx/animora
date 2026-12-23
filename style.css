@@ -2223,3 +2223,234 @@ body[data-mode="light"] .pill{color:var(--text);background:#fff}
     min-height: 170px !important;
   }
 }
+/* ============================================================
+   📱 MOBILE FIX FINAL — تضمینی
+   ============================================================ */
+@media (max-width: 768px) {
+  /* ۱. جلوگیری از بیرون‌زدگی کل صفحه */
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+    width: 100% !important;
+  }
+
+  /* ۲. هدر و لوگو */
+  header {
+    height: auto !important;
+    padding: 8px 0 !important;
+  }
+  .nav {
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+  .logo {
+    font-size: 18px !important;
+    order: 1;
+  }
+  .header-actions {
+    flex-wrap: wrap !important;
+    order: 2;
+    justify-content: flex-end !important;
+    gap: 4px !important;
+  }
+  .search-wrap {
+    width: 100% !important;
+    order: 3;
+    margin-top: 6px !important;
+  }
+  .search-wrap input {
+    height: 36px !important;
+    font-size: 13px !important;
+  }
+  .pill, .sound-btn, .burger {
+    font-size: 11px !important;
+    padding: 6px 9px !important;
+    height: 34px !important;
+  }
+
+  /* ۳. اسلایدر (بنر جوجوتسو) */
+  .hero-slider {
+    height: 240px !important;
+    border-radius: 14px !important;
+    margin: 10px 0 !important;
+  }
+  .hero-slide {
+    padding: 16px !important;
+  }
+  .hero-slide::before {
+    background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.6) 60%, rgba(0,0,0,.2) 100%) !important;
+  }
+  .hero-slide-content {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .hero-slide-content h2 {
+    font-size: 20px !important;
+    margin: 4px 0 !important;
+    white-space: normal !important;
+  }
+  .hero-slide-content p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+    margin-bottom: 10px !important;
+    display: block !important;
+  }
+  .hero-badge {
+    font-size: 10px !important;
+    padding: 3px 10px !important;
+    margin-bottom: 6px !important;
+  }
+  .hero-actions {
+    gap: 6px !important;
+    flex-wrap: wrap !important;
+  }
+  .hero-actions button {
+    padding: 8px 12px !important;
+    font-size: 11px !important;
+  }
+  .slider-arrow {
+    width: 30px !important;
+    height: 30px !important;
+    font-size: 16px !important;
+  }
+
+  /* ۴. گرید آمار */
+  .mini-stats-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+  .mini-stat {
+    padding: 12px 6px !important;
+  }
+  .mini-stat-num {
+    font-size: 20px !important;
+  }
+  .mini-stat-label {
+    font-size: 10px !important;
+  }
+
+  /* ۵. ردیف‌های افقی */
+  .anime-row-section {
+    padding: 10px 0 !important;
+  }
+  .row-head h2 {
+    font-size: 15px !important;
+  }
+  .row-head .pill {
+    font-size: 10px !important;
+    padding: 5px 8px !important;
+  }
+  .anime-row {
+    gap: 8px !important;
+    padding-bottom: 6px !important;
+  }
+  .anime-card-h {
+    flex: 0 0 120px !important;
+  }
+  .anime-card-h .poster {
+    height: 165px !important;
+    font-size: 34px !important;
+  }
+  .anime-card-h .info {
+    padding: 8px !important;
+  }
+  .anime-card-h .info h3 {
+    font-size: 11px !important;
+  }
+  .anime-card-h .info .meta {
+    font-size: 9px !important;
+  }
+
+  /* ۶. کارت‌های تب انیمه */
+  .cards {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 9px !important;
+  }
+  #discover .anime .poster {
+    height: 190px !important;
+    min-height: 190px !important;
+  }
+  .anime .info {
+    padding: 9px !important;
+  }
+  .anime .info h3 {
+    font-size: 12px !important;
+  }
+  .anime .info button {
+    font-size: 10px !important;
+    padding: 6px 4px !important;
+    margin-top: 4px !important;
+  }
+
+  /* ۷. نوار پایین موبایل */
+  .bottom-nav {
+    display: flex !important;
+  }
+  body {
+    padding-bottom: 68px !important;
+  }
+  .bottom-nav a {
+    padding: 5px 8px !important;
+    font-size: 9px !important;
+  }
+  .bottom-nav a span:first-child {
+    font-size: 16px !important;
+  }
+
+  /* ۸. مودال‌ها */
+  .dialog {
+    width: 96% !important;
+    padding: 16px !important;
+    max-height: 86vh !important;
+  }
+  .profile-stats-row {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .avatar-emoji-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  /* ۹. بخش‌های دیگه */
+  .tool {
+    padding: 14px !important;
+  }
+  .fact-card {
+    padding: 10px 12px !important;
+  }
+  .fact-text {
+    font-size: 12px !important;
+  }
+  .calendar-day {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px !important;
+  }
+  .calendar-day-name {
+    width: 100% !important;
+  }
+  .section-head h2 {
+    font-size: 17px !important;
+  }
+  .wrap {
+    padding: 0 12px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-slide-content h2 {
+    font-size: 17px !important;
+  }
+  .hero-slider {
+    height: 220px !important;
+  }
+  .anime-card-h {
+    flex: 0 0 110px !important;
+  }
+  .anime-card-h .poster {
+    height: 150px !important;
+  }
+  #discover .anime .poster {
+    height: 160px !important;
+    min-height: 160px !important;
+  }
+}
