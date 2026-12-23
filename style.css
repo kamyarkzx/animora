@@ -2563,82 +2563,64 @@ body[data-mode="light"] .pill{color:var(--text);background:#fff}
     gap: 10px !important;
     z-index: 40 !important;
   }
-}
-/* ============================================================
-   📱 THEME MODAL — دقیقاً مثل نسخه پی‌سی در موبایل
+}/* ============================================================
+   📱 THEME MODAL — نسخه‌ی تضمینی و بدون بریدگی
    ============================================================ */
 @media (max-width: 768px) {
-
-  /* مودال رو یه کم بازتر و تمیزتر کن */
-  .dialog {
-    width: 96% !important;
-    padding: 18px !important;
-    max-height: 90vh !important;
-  }
-
-  /* گرید تم‌ها ۲ ستونه با فاصله‌ی درست */
+  
+  /* گرید تم‌ها ۲ ستونه ولی با عرض کامل */
   .theme-grid-2 {
     display: grid !important;
     grid-template-columns: 1fr 1fr !important;
-    gap: 10px !important;
+    gap: 8px !important;
     width: 100% !important;
+    box-sizing: border-box !important;
   }
 
-  /* دکمه‌های تم دقیقاً مثل دسکتاپ ولی با فونت و سایز مناسب موبایل */
+  /* دکمه‌های تم: پهن، بدون بریدگی، تراز وسط */
   .theme-card-btn {
     width: 100% !important;
-    min-height: 46px !important;
-    padding: 10px 12px !important;
-    font-size: 13px !important;  /* فونت درشت‌تر و خوانا */
-    font-family: 'Orbitron', 'Vazirmatn', Tahoma, sans-serif !important;
-    letter-spacing: 0.5px !important;
-    gap: 8px !important;
-    border-radius: 12px !important;
+    min-height: 42px !important;
+    padding: 6px 4px !important;
+    font-size: 11px !important;
+    font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+    letter-spacing: 0px !important;
+    gap: 4px !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    flex-direction: row-reverse !important; /* دایره سمت راست، متن سمت چپ (مثل پی‌سی خودت) */
+    flex-direction: row !important; /* برگردون به حالت عادی */
     white-space: nowrap !important;
-    overflow: hidden !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    box-sizing: border-box !important;
   }
 
-  /* دایره‌ی رنگی همون‌طور که توی نسخه پی‌سی بود */
+  /* دایره‌ی رنگی کوچک و تمیز */
   .theme-dot {
-    width: 16px !important;
-    height: 16px !important;
+    width: 12px !important;
+    height: 12px !important;
+    min-width: 12px !important;
     flex-shrink: 0 !important;
   }
 
-  /* حالت نمایش (روشن/تاریک) ۲ ستونه و هم‌اندازه */
+  /* حالت نمایش هم مثل تم‌ها */
   .mode-grid-2 {
     display: grid !important;
     grid-template-columns: 1fr 1fr !important;
-    gap: 10px !important;
+    gap: 8px !important;
     width: 100% !important;
   }
 
   .mode-card-btn {
     width: 100% !important;
-    min-height: 46px !important;
-    padding: 10px 12px !important;
-    font-size: 13px !important;
-    font-family: 'Orbitron', 'Vazirmatn', Tahoma, sans-serif !important;
+    min-height: 42px !important;
+    padding: 6px 4px !important;
+    font-size: 12px !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    gap: 6px !important;
-    border-radius: 12px !important;
-  }
-
-  /* عنوان‌ها و متن راهنما */
-  .theme-section-title {
-    font-size: 14px !important;
-    margin: 16px 0 10px !important;
-    font-family: 'Vazirmatn', Tahoma, sans-serif !important;
-  }
-
-  .theme-hint {
-    font-size: 11px !important;
-    margin-top: 12px !important;
+    gap: 4px !important;
+    white-space: nowrap !important;
   }
 }
