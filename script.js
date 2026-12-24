@@ -59,6 +59,7 @@ function openAppearance(){
 
     <div class="theme-hint">تغییرات خودکار ذخیره می‌شوند.</div>
   `);
+  document.getElementById('dialog').classList.add('theme-dialog');
 }
 function setSkin(skin){
   document.body.dataset.skin = skin;
@@ -89,8 +90,10 @@ function toast(s){
 }
 
 function openDialog(title, body){
-  document.getElementById('dialog').innerHTML =
-    `<h3>${title}</h3><p>${body}</p><button class="primary" onclick="closeModal()">باشه</button>`;
+  const dialog = document.getElementById('dialog');
+  dialog.classList.remove('theme-dialog');
+  dialog.innerHTML =
+    `<h3>${title}</h3><div class="dialog-body">${body}</div><button class="primary dialog-ok" onclick="closeModal()">باشه</button>`;
   document.getElementById('modal').classList.add('show');
 }
 function closeModal(){ document.getElementById('modal').classList.remove('show'); }

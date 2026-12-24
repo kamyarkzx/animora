@@ -2636,4 +2636,125 @@ body[data-mode="light"] .pill{color:var(--text);background:#fff}
     box-sizing: border-box !important;
     white-space: nowrap !important;
   }
+}}
+/* ============================================================
+   MOBILE APPEARANCE PANEL — layout repair
+   ============================================================ */
+.dialog-body { min-width: 0; }
+.theme-dialog {
+  width: min(520px, 100%);
+  max-height: min(88vh, 760px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.theme-dialog .dialog-body {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 2px 8px;
+  overscroll-behavior: contain;
+}
+.theme-dialog .theme-section-title { margin-top: 12px; }
+.theme-dialog .theme-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+.theme-dialog .theme-card-btn {
+  direction: ltr;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  height: auto;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  overflow: visible;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 1.2;
+}
+.theme-dialog .theme-card-btn > span:first-child {
+  display: block;
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
+  overflow: visible;
+  text-overflow: clip;
+  text-align: left;
+  white-space: nowrap;
+}
+.theme-dialog .theme-dot {
+  width: 15px;
+  height: 15px;
+  min-width: 15px;
+  flex: 0 0 15px;
+}
+.theme-dialog .mode-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.theme-dialog .mode-card-btn {
+  min-width: 0;
+  min-height: 46px;
+  white-space: nowrap;
+}
+.theme-dialog .theme-hint {
+  padding: 8px 0 2px;
+  margin-top: 8px;
+}
+.theme-dialog .dialog-ok {
+  flex: 0 0 auto;
+  align-self: flex-end;
+  margin: 10px 0 0;
+  min-width: 104px;
+}
+
+@media (max-width: 600px) {
+  .modal {
+    padding: 12px;
+    align-items: center;
+  }
+  .theme-dialog {
+    width: 100%;
+    max-width: 100%;
+    max-height: 88vh;
+    max-height: 88dvh;
+    padding: 18px 16px 16px;
+    border-radius: 22px;
+  }
+  .theme-dialog h3 {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0 0 6px;
+  }
+  .theme-dialog .theme-grid-2 { gap: 8px; }
+  .theme-dialog .theme-card-btn {
+    min-height: 46px;
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+  .theme-dialog .theme-section-title {
+    font-size: 14px;
+    margin: 10px 0 8px;
+  }
+  .theme-dialog .mode-card-btn {
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 12px;
+  }
+  .theme-dialog .dialog-ok {
+    min-height: 46px;
+    padding: 10px 26px;
+  }
+}
+
+@media (max-width: 360px) {
+  .theme-dialog .theme-grid-2 { grid-template-columns: 1fr; }
+  .theme-dialog .theme-card-btn { font-size: 12px; }
 }
